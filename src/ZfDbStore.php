@@ -1,10 +1,10 @@
 <?php
 
-namespace gipfl\ZfDbStore;
+namespace nonini\ZfDbStore;
 
 use InvalidArgumentException;
 use RuntimeException;
-use gipfl\ZfDb\Adapter\Adapter;
+use nonini\ZfDb\Adapter\Adapter;
 use Zend_Db_Adapter_Abstract as ZfDb;
 use function array_key_exists;
 use function assert;

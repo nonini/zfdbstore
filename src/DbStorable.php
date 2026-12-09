@@ -1,6 +1,6 @@
 <?php
 
-namespace gipfl\ZfDbStore;
+namespace nonini\ZfDbStore;
 
 use RuntimeException;
 

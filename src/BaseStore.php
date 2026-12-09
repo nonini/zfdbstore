@@ -1,6 +1,6 @@
 <?php
 
-namespace gipfl\ZfDbStore;
+namespace nonini\ZfDbStore;
 
 use Evenement\EventEmitterTrait;
 use RuntimeException;
@@ -83,8 +83,8 @@ abstract class BaseStore implements Store
      *
      * @param StorableInterface $storable
      * @return bool
-     * @throws \gipfl\ZfDb\Adapter\Exception\AdapterException
-     * @throws \gipfl\ZfDb\Statement\Exception\StatementException
+     * @throws \nonini\ZfDb\Adapter\Exception\AdapterException
+     * @throws \nonini\ZfDb\Statement\Exception\StatementException
      * @throws \Zend_Db_Adapter_Exception
      */
     abstract protected function insertIntoStore(StorableInterface $storable);
