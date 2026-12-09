@@ -6,6 +6,7 @@ use InvalidArgumentException;
 use RuntimeException;
 use nonini\ZfDb\Adapter\Adapter;
 use Zend_Db_Adapter_Abstract as ZfDb;
+
 use function array_key_exists;
 use function assert;
 use function implode;

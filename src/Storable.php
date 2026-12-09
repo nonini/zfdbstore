@@ -185,7 +185,8 @@ trait Storable
             return false;
         }
 
-        if ((is_int($value) || (is_string($value) && ctype_digit($value)))
+        if (
+            (is_int($value) || (is_string($value) && ctype_digit($value)))
             && (string) $value === (string) $currentProperty
         ) {
             return false;
